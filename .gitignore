@@ -1,0 +1,61 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset meta noise / OS
+.DS_Store
+*.swp
+*~
+
+# IDE / VS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vsconfig
+
+# Builds, packages & large video recordings (use GitHub Releases)
+/*.zip
+/*.7z
+/*.rar
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Crash / debug
+sysinfo.txt
+crashlytics-build.properties
+
+# Addressables / Burst (if regenerated)
+**/AddressableAssetsData/*/addressables_content_state.bin
+**/StreamingAssets/aa/*
+
+# Local scratch
+/tmp-vr-zoo-preview/
